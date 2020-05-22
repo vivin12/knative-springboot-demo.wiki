@@ -4,6 +4,7 @@ The Application already has all the changes needed to run on open liberty runtim
 2. Added _server.xml_ under _`src/main/liberty/config`_
 3. Created a Dockerfile. Check the file _Dockerfile.liberty_
 4. run _./mvnw package_
+5. run _./mvnw liberty:run_
 4. docker build -f Dockerfile.liberty -t knative-springboot-liberty .
 
 
