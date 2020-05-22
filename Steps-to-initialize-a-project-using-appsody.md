@@ -1,7 +1,7 @@
 # Steps to initialize a project using Appsody
 
 ## Installation
-To install appsody CLI follow instructions for your OS - `https://appsody.dev/docs/installing/installing-appsody/`
+To install appsody CLI follow instructions for your OS - https://appsody.dev/docs/installing/installing-appsody/
 
 ## Steps to initialize
 Follow these steps if you have access to Appsody stack and you would like to initialize project using Appsody.
@@ -35,7 +35,7 @@ Follow these steps if you have access to Appsody stack and you would like to ini
 
     `appsody run`
 
-    Open the application using the web browser at `http://localhost:8080`
+    Open the application using the web browser at - http://localhost:8080
 
     By default, the template provides the below endpoints:
 
@@ -49,6 +49,6 @@ Follow these steps if you have access to Appsody stack and you would like to ini
        Prometheus endpoint: http://localhost:8080/actuator/prometheus
       ```
 
-For more details on the springboot stack, refer - `https://github.com/appsody/stacks/blob/master/incubator/java-spring-boot2/README.md`
+For more details on the springboot stack, refer - https://github.com/appsody/stacks/blob/master/incubator/java-spring-boot2/README.md
 
 Now you are all set to start adding features to your app!
